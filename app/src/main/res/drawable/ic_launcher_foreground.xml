@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background subtle shadow/accent of the book -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M54,36 C48,32 36,32 26,36 V76 C36,72 48,72 54,76 C60,72 72,72 82,76 V36 C72,32 60,32 54,36 Z" />
+
+    <!-- Left Book Page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 C46,29 34,29 24,34 V74 C34,69 46,69 54,74 Z" />
+
+    <!-- Right Book Page -->
+    <path
+        android:fillColor="#ECEFF1"
+        android:pathData="M54,34 C62,29 74,29 84,34 V74 C74,69 62,69 54,74 Z" />
+
+    <!-- Glowing Book Spine & Ribbon Bookmark -->
+    <path
+        android:fillColor="#DCA134"
+        android:pathData="M52,32 H56 V78 L54,74 L52,78 Z" />
+
+    <!-- Tiny page line decorations for textual depth -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M28,42 H48 V44 H28 Z M28,48 H48 V50 H28 Z M28,54 H44 V56 H28 Z M28,60 H40 V62 H28 Z" />
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M60,42 H80 V44 H60 Z M60,48 H80 V50 H60 Z M60,54 H76 V56 H60 Z M60,60 H72 V62 H60 Z" />
+</vector>

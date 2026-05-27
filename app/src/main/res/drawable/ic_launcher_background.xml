@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Midnight Blue Background -->
+    <path
+        android:fillColor="#11141D"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Soft Golden Gradient-like diagonal accent ray -->
+    <path
+        android:fillColor="#1A2030"
+        android:pathData="M0,0 L108,108 L108,80 L80,108 Z" />
+
+    <path
+        android:fillColor="#1D2331"
+        android:pathData="M108,0 L0,108 L0,90 L90,0 Z" />
+
+    <!-- Tiny elegant stars/dots representing stories and imagination in the night -->
+    <path
+        android:fillColor="#DCA134"
+        android:pathData="M24,20 L25,21 L24,22 L23,21 Z" />
+    <path
+        android:fillColor="#DCA134"
+        android:pathData="M88,18 L89,19 L88,20 L87,19 Z" />
+    <path
+        android:fillColor="#8E98A8"
+        android:pathData="M15,75 T16,76" />
+    <path
+        android:fillColor="#8E98A8"
+        android:pathData="M92,72 T93,73" />
+</vector>

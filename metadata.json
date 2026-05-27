@@ -1,0 +1,6 @@
+{
+  "name": "Novel Reader",
+  "description": "A polished offline novel reader featuring personalized top picks, featured series, trending books, and reading progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
